@@ -1,1 +1,1 @@
-![](C:\Users\yeso\Desktop\mockups)
+![](https://github.com/yesimoral/SWE573/blob/master/images/Landing%20Page.png)
