@@ -10,14 +10,15 @@ Twitter API
 1. The REST APIs provide programmatic access to read and write Twitter data. Create a new Tweet, read user profile and follower data, and more. The REST API identifies Twitter applications and users using OAuth; responses are in JSON format.
 
 **Controllers**
-1. 
-2.
-3.
+
+1. mapController()
+2. twitterController()
 
 **Views**
-1. Dashboard
-2. WorldMap
-3. TimeMap
-4. TweetTimer
+
+1. Dashboard (connected to twitterController)
+2. WorldMap (connected to mapController)
+3. TimeMap (connected to mapController)
+4. TweetTimer (connected to twitterController)
 
 ![](https://github.com/yesimoral/SWE573/blob/master/myFollowerz.JPG)
