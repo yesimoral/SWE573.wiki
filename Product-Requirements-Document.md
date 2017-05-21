@@ -1,12 +1,8 @@
-1. User shall be able to sign up using the existing Twitter account.
-2.  User shall be able to login using the same Twitter account.
-2.1. User should be able to sign out from any of the pages in the application 
-3. User shall have only one Twitter account linked to their account. 
-4. User should be able to see the list of his/her followers. 
-4.1. In the dashboard, each time user loads a page, 20 user should be pulled from the whole followers list
-4.2 There should be a search-box to in order to be able to look up for followers from the list to make sure the list contains certain users when the list is loaded incomplete 
-5. User should be able to see the distribution of his/her followers pinned on a world map.
-5.1 The pins on the world map should match the list populated in the Dashboard. It should only show the users listed in the dashboard. 
-6. User should be able to see the most active hours in a day to decide the best time to tweet. 
+myFollowerz is a twitter application which is planned, designed and implemented for Software Development Practice (SWE 573) 2017 Spring project. In this application, users can get the list of their twitter followers, see them on a world map and set timers to tweet at a future hour and a day. 
 
+Because Github's current markdown implementation does not properly render nested enumerated lists, the require document will be maintained in a [a google document.](https://docs.google.com/document/d/1UnnVfhVo172_un4o65EWkrTg7eTezHTUuXFD6SASL9U/edit?usp=sharing) This document can be viewed anonymously.
+
+Considering the difficulties of managing an open source material on Google Docs, the document will not be editable. Please report your change requests related to requirements in Github's issue system.
+
+Do not forget to specify its enumerated number when mentioning a requirement in a code comment or in an issue.
 
